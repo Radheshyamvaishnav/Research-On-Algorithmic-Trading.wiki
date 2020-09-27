@@ -121,3 +121,18 @@ AI is being increasingly utilized in the algorithmic trading sector and offers m
 
 As of May 15th, 2018,” I Know First ” finished the implementation and the training period of its AI-based ranking and forecasting model for the main equities listed on the National Stock Exchange (NSE) of India, specifically a selection of 366 equally-weighted stocks. On this date,” I Know First ” published the first Indian stock forecast for the subscribed investors in the local Indian market, as the timing of the data feed and the forecast generation was adjusted to the respective time zone.
 
+<br><br>
+
+### References<hr />
+
+* https://www.investopedia.com/terms/a/algorithmictrading.asp#:~:text=Algorithmic%20trading%20is%20a%20process,to%20the%20market%20over%20time
+* https://algorithmictrading.net/history-of-algorithmic-trading/
+* https://www.nasdaq.com/articles/advantages-algorithmic-trading-2019-06-07
+* https://www.quora.com/How-does-an-algorithmic-trading-system-architecture-look-like
+* https://www.moneycontrol.com/news/business/markets/algo-trading-here-are-five-steps-to-set-up-your-own-algorithm-3778381.html
+* https://iknowfirst.com/launch-know-firsts-ai-predictive-system-indian-stock-market-beating-the-nse-benchmark
+* https://iknowfirst.com/launch-know-firsts-ai-predictive-system-indian-stock-market-beating-the-nse-benchmark
+* https://www.adigitalblogger.com/algo-trading/algo-trading-nse/
+
+
+

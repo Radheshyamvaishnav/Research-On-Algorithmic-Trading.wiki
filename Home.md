@@ -1,5 +1,4 @@
-<h1>Algorithmic Trading<h1>
-<br>
+<h1> Algorithmic Trading<h1>
 <br>
 
 ### Introduction<hr />
